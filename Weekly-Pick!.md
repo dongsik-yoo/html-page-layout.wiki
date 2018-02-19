@@ -1,7 +1,7 @@
 ## Weekly Magazine
-* [Javascript Weekly] [Issue 373 — December 22, 2017](http://javascriptweekly.com/issues/373)
-* [FrontEnd Focus] [Issue 327 — December 20, 2017](https://frontendfoc.us/issues/327)
-* [Node Weekly] [Issue 225 — December 21, 2017 ](https://nodeweekly.com/issues/225)
+* [Javascript Weekly] [Issue 373 — February 16, 2018](http://javascriptweekly.com/issues/373)
+* [FrontEnd Focus] [Issue 327 — February 14, 2018](https://frontendfoc.us/issues/327)
+* [Node Weekly] [Issue 225 — February 15, 2018 ](https://nodeweekly.com/issues/225)
 
 ## Weekly Pick!
 > 원글 : 유동식(FE개발랩)
@@ -436,4 +436,4 @@ _addEventListener() {
 
 경험 상 기획 단계에서 적정선에서 기능 협의를 해두지 않으면 네이티브 워드와 끝없이 비교당할 수도 있다. 개인적인 생각으로는 Text노드에서 좌표를 제공하는 스펙이 추가가 된다면 혹은 WebAssembly에서 DOM을 접근하는 것이 지원된다면 좀 더 수월하게 더 나은 성능으로 웹 워드를 구현할 수 있지 않을까 생각한다.
 
-온갖 어려움을 겪고도 웹 워드를 만들고자 하는 프론트엔드 개발자의 생각에 조금이나마 공감한다면 작성한 소스 코드는 여기 [html-page-layout](https://github.com/dongsik-yoo/html-page-layout)에 있고 데모는 [여기](https://github.com/dongsik-yoo/html-page-layout)에 있으니 참고 바란다.
+온갖 어려움을 겪고도 웹 워드를 만들고자 하는 프론트엔드 개발자의 생각에 조금이나마 공감한다면 작성한 소스 코드는 여기 [html-page-layout](https://github.com/dongsik-yoo/html-page-layout)에 있고 데모는 [여기](https://dongsik-yoo.github.io/html-page-layout/)에 있으니 참고 바란다.
