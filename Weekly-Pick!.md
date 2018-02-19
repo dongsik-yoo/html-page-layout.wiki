@@ -23,13 +23,13 @@
 
 ## 자, 이제 시작해볼까
 
-지난 글에서 쪽을 레이아웃하기 위한 각 단계을 설명하였다. 이 과정은 아래와 같은 순서로 이루어진다.
+지난 글에서 쪽을 레이아웃하기 위한 각 단계를 설명하였다. 이 과정은 아래와 같은 순서로 이루어진다.
 
 * [쪽 사이에 걸쳐진 문단을 나누는 단계](https://github.com/nhnent/fe.javascript/wiki/December-18---December-22,-2017#%EC%AA%BD-%EC%82%AC%EC%9D%B4%EC%97%90-%EA%B1%B8%EC%B3%90%EC%A7%84-%EB%AC%B8%EB%8B%A8%EC%9D%84-%EB%82%98%EB%88%84%EB%8A%94-%EB%8B%A8%EA%B3%84)
 * [문단을 줄로 나누는 단계](https://github.com/nhnent/fe.javascript/wiki/December-18---December-22,-2017#%EB%AC%B8%EB%8B%A8%EC%9D%84-%EC%A4%84%EB%A1%9C-%EB%82%98%EB%88%84%EB%8A%94-%EB%8B%A8%EA%B3%84)
 * [다시 쪽 레이아웃 수행이 필요한 이벤트 처리](https://github.com/nhnent/fe.javascript/wiki/December-18---December-22,-2017#%EB%8B%A4%EC%8B%9C-%EC%AA%BD-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EC%88%98%ED%96%89%EC%9D%B4-%ED%95%84%EC%9A%94%ED%95%9C-%EC%9D%B4%EB%B2%A4%ED%8A%B8)
 
-각 단계을 실제로 코드에서 구현해 보자.
+각 단계를 실제로 코드에서 구현해 보자.
 
 ### 쪽 사이에 걸쳐진 문단을 나누는 단계
 
@@ -400,7 +400,10 @@ nextParagraph.normalize();
 ```
 
 이제 문단이 쪽 사이에 걸칠 경우 문단을 줄 단위로 나누어 이전과 다음 쪽에 표현할 수 있다.
+
+**Before**
 ![image](https://user-images.githubusercontent.com/26706716/36353819-79761476-150e-11e8-8fec-9e299852b19e.png)
+**After**
 ![image](https://user-images.githubusercontent.com/26706716/36355436-881a2bbc-1526-11e8-9f25-14d26cef666d.png)
 
 ### 쪽 레이아웃 수행이 필요한 이벤트 처리
@@ -420,6 +423,7 @@ _addEventListener() {
 }
 ```
 
+**글자 입력 중 쪽 레이아웃**
 ![2018-02-19 05_21_17](https://user-images.githubusercontent.com/26706716/36356381-c1dfb5f2-1534-11e8-9b0c-cb08b234fb98.gif)
 
 ## 마치며
